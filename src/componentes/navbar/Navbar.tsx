@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, Menu, Shield, X } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
 
 function Navbar() {
@@ -55,7 +55,7 @@ function Navbar() {
                 shadow-lg shadow-cyan-500/20
               "
             >
-              <Shield size={20} />
+              <img src="/icone_fox_guard.png" alt="FoxGuard Logo" className="w-8 h-8 object-contain" />
             </div>
 
             <h1 className="text-xl font-bold tracking-tight">

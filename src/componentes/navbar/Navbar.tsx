@@ -37,17 +37,17 @@ function Navbar() {
           }
         `}
       >
-        <div className="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between">
-          
+        <div className="max-w-7xl mx-auto px-8 h-24 flex items-center justify-between">
+
           {/* Logo */}
           <Link
             to="/"
-            className="flex items-center gap-3 text-white"
+            className="flex items-center gap-4 text-white"
           >
             <div
               className="
-                w-10 h-10
-                rounded-xl
+                w-14 h-14
+                rounded-2xl
                 bg-linear-to-br
                 from-cyan-400
                 to-violet-600
@@ -55,17 +55,21 @@ function Navbar() {
                 shadow-lg shadow-cyan-500/20
               "
             >
-              <img src="/icone_fox_guard.png" alt="FoxGuard Logo" className="w-8 h-8 object-contain" />
+              <img
+                src="/icone_fox_guard.png"
+                alt="FoxGuard Logo"
+                className="w-10 h-10 object-contain"
+              />
             </div>
 
-            <h1 className="text-xl font-bold tracking-tight">
+            <h1 className="text-2xl font-bold tracking-tight">
               <span className="font-extrabold">Fox</span>
               <span className="font-light text-white/80">Guard</span>
             </h1>
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden md:flex items-center gap-12">
             {links.map((link) => (
               <Link
                 key={link.name}
@@ -73,7 +77,8 @@ function Navbar() {
                 onClick={() => setActive(link.name)}
                 className={`
                   relative
-                  text-sm
+                  text-base
+                  font-medium
                   transition-all duration-300
                   ${
                     active === link.name
@@ -95,7 +100,7 @@ function Navbar() {
                     ${
                       active === link.name
                         ? "w-full"
-                        : "w-0 group-hover:w-full"
+                        : "w-0"
                     }
                   `}
                 />
@@ -110,21 +115,21 @@ function Navbar() {
               onClick={() => setActive("Produtos")}
               className="
                 hidden md:flex
-                items-center gap-2
-                px-5 py-3
-                rounded-xl
-                text-sm font-semibold
-                text-white
-                bg-linear-to-r
-                from-violet-600
-                to-cyan-500
+                items-center justify-center gap-2
+                px-7 py-3.5
+                bg-gradient-to-r
+                from-foxBlue
+                to-foxPurple
                 hover:scale-105
-                transition-all duration-300
-                shadow-lg shadow-violet-500/20
+                transition-all
+                rounded-2xl
+                font-bold
+                text-base
+                shadow-lg shadow-foxBlue/20
               "
             >
               Ver Produtos
-              <ArrowRight size={18} />
+              <ArrowRight size={20} />
             </Link>
 
             {/* Mobile Button */}
@@ -133,10 +138,10 @@ function Navbar() {
               className="
                 md:hidden
                 text-white
-                p-2
+                p-3
               "
             >
-              {menuOpen ? <X /> : <Menu />}
+              {menuOpen ? <X size={28} /> : <Menu size={28} />}
             </button>
           </div>
         </div>
@@ -159,6 +164,7 @@ function Navbar() {
         `}
       >
         <div className="px-6 py-6 flex flex-col gap-6">
+
           {links.map((link) => (
             <Link
               key={link.name}
@@ -168,7 +174,9 @@ function Navbar() {
                 setMenuOpen(false);
               }}
               className={`
-                text-sm font-medium transition-all
+                text-base
+                font-medium
+                transition-all
                 ${
                   active === link.name
                     ? "text-white"
@@ -188,9 +196,9 @@ function Navbar() {
             }}
             className="
               flex items-center justify-center gap-2
-              px-5 py-3
-              rounded-xl
-              text-sm font-semibold
+              px-5 py-4
+              rounded-2xl
+              text-base font-semibold
               text-white
               bg-linear-to-r
               from-violet-600
@@ -198,7 +206,7 @@ function Navbar() {
             "
           >
             Ver Produtos
-            <ArrowRight size={18} />
+            <ArrowRight size={20} />
           </Link>
         </div>
       </div>

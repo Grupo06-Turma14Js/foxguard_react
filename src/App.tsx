@@ -1,14 +1,23 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
 import Navbar from "./componentes/navbar/Navbar";
 import Footer from "./componentes/footer/Footer";
 import Home from "./pages/Home";
-import Produtos from "./pages/Produtos";
 import Sobre from "./pages/Sobre";
+import Produtos from "./pages/Produtos"; 
 
 function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen flex flex-col bg-slate-950">
+      <div className="min-h-screen flex flex-col bg-[#050A14] text-white font-inter">
+        
+        <ToastContainer 
+          position="top-right" 
+          autoClose={3000} 
+          theme="dark" 
+        />
         
         <Navbar />
 

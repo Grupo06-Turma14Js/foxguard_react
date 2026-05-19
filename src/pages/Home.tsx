@@ -1,5 +1,3 @@
-import { Link } from "react-router-dom";
-
 export default function Home() {
   return (
     <div className="bg-[#070A1A] text-white min-h-screen">
@@ -22,7 +20,7 @@ export default function Home() {
           
           {/* Badge Superior */}
           <div className="flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-1.5 rounded-full mb-6">
-            <span className="w-2 height-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
             <p className="text-[10px] md:text-xs uppercase tracking-widest text-gray-300 font-medium">
               by HexaFox Solutions
             </p>
@@ -250,7 +248,7 @@ export default function Home() {
               24/7
             </span>
             <span className="text-xs text-gray-400 mt-2 font-medium tracking-wide">
-              Suporte ativo
+              Suporte active
             </span>
           </div>
 
@@ -266,7 +264,6 @@ export default function Home() {
 
         </div>
       </section>
-
 
     </div>
   );

@@ -42,14 +42,9 @@ function Sobre() {
               Somos uma equipe apaixonada por{" "}
               <span className="text-cyan-400 italic">tecnologia</span>, dedicada
               à <span className="text-purple-400 italic">segurança</span> e
-              movida pela <span className="text-blue-400 italic">inovação</span>
-              .
-              <span className="text-2xl md:text-4xl font-semibold leading-relaxed">
-                {" "}
-                Nossa missão é proteger o que mais importa na vida das pessoas:
-                seus dispositivos e seus dados.
-              </span>
-              .
+              movida pela <span className="text-blue-400 italic">inovação</span>.
+              Nossa missão é proteger o que mais importa na vida das pessoas:
+              seus dispositivos e seus dados.
             </p>
           </div>
         </div>
@@ -68,18 +63,7 @@ function Sobre() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* CARD */}
-            <div
-              className="relative
-      overflow-hidden
-      rounded-3xl
-      border border-zinc-800
-      bg-black
-      p-8
-      transition-all
-      duration-300
-      hover:-translate-y-2
-      hover:border-blue-500"
-            >
+            <div className="relative overflow-hidden rounded-3xl border border-zinc-800 bg-black p-8 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500">
               <div className="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center mb-6">
                 🔒
               </div>
@@ -93,22 +77,7 @@ function Sobre() {
             </div>
 
             {/* CARD */}
-            <div
-              className="relative
-      overflow-hidden
-      rounded-3xl
-      border border-blue-900/40
-      bg-gradient-to-br
-      from-black
-    via-[#030712]
-    to-[#071028]
-      p-8
-      transition-all
-      duration-300
-      hover:-translate-y-2
-      hover:border-cyan-400
-      hover:shadow-[0_0_40px_rgba(34,211,238,0.15)]"
-            >
+            <div className="relative overflow-hidden rounded-3xl border border-blue-900/40 bg-gradient-to-br from-black via-[#030712] to-[#071028] p-8 transition-all duration-300 hover:-translate-y-2 hover:border-cyan-400 hover:shadow-[0_0_40px_rgba(34,211,238,0.15)]">
               <div className="w-12 h-12 rounded-xl bg-cyan-500/20 flex items-center justify-center mb-6">
                 👁️
               </div>
@@ -122,19 +91,7 @@ function Sobre() {
             </div>
 
             {/* CARD */}
-            <div
-              className="relative
-overflow-hidden
-rounded-3xl
-border border-blue-950/40
-bg-[#071024]
-p-8
-transition-all
-duration-300
-hover:-translate-y-2
-hover:border-blue-500
-hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]"
-            >
+            <div className="relative overflow-hidden rounded-3xl border border-blue-950/40 bg-[#071024] p-8 transition-all duration-300 hover:-translate-y-2 hover:border-blue-500 hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]">
               <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center mb-6">
                 ⭐
               </div>
@@ -168,7 +125,7 @@ hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]"
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="">
+            <div>
               <div className="text-4xl mb-6">🛡️</div>
 
               <h3 className="text-2xl font-semibold mb-4 italic">
@@ -180,7 +137,7 @@ hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]"
               </p>
             </div>
 
-            <div className="">
+            <div>
               <div className="text-4xl mb-6">⚡</div>
 
               <h3 className="text-2xl font-semibold mb-4 italic">
@@ -192,7 +149,7 @@ hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]"
               </p>
             </div>
 
-            <div className="">
+            <div>
               <div className="text-4xl mb-6">💻</div>
 
               <h3 className="text-2xl font-semibold mb-4 italic">
@@ -204,7 +161,7 @@ hover:shadow-[0_0_40px_rgba(59,130,246,0.12)]"
               </p>
             </div>
 
-            <div className="">
+            <div>
               <div className="text-4xl mb-6">🚀</div>
 
               <h3 className="text-2xl font-semibold mb-4 italic">Atendimento ágil</h3>

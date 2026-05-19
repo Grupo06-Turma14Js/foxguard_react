@@ -56,8 +56,7 @@ const Produtos: React.FC = () => {
         
         <header className="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
           <div className="text-center lg:text-left flex-1"> 
-            <h1 className="font-playfair text-5xl font-bold bg-gradient-to-r from-foxCyan 
-              to-foxPurple bg-clip-text text-transparent">
+            <h1 className="font-playfair text-5xl font-bold bg-gradient-to-r from-foxCyan to-foxPurple bg-clip-text text-transparent">
               Apólices Ativas
             </h1>
             
@@ -73,9 +72,7 @@ const Produtos: React.FC = () => {
               <input
                 type="text"
                 placeholder="Pesquise por cliente"
-                className="w-full bg-white/5 border border-white/10 backdrop-blur-md rounded-xl py-3 pl-12 
-                pr-4 focus:outline-none focus:border-foxCyan/50 transition-all font-inter 
-                placeholder:text-gray-500 text-sm relative"
+                className="w-full bg-white/5 border border-white/10 backdrop-blur-md rounded-xl py-3 pl-12 pr-4 focus:outline-none focus:border-foxCyan/50 transition-all font-inter placeholder:text-gray-500 text-sm relative"
                 value={busca}
                 onChange={(e) => {
                   setBusca(e.target.value);
@@ -84,9 +81,7 @@ const Produtos: React.FC = () => {
               />
             </div>
 
-            <button className="w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r
-                  from-foxBlue to-foxPurple hover:scale-105 transition-all rounded-xl 
-                    font-bold text-sm shadow-lg shadow-foxBlue/20">
+            <button className="w-full md:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-gradient-to-r from-foxBlue to-foxPurple hover:scale-105 transition-all rounded-xl font-bold text-sm shadow-lg shadow-foxBlue/20">
               <Plus size={20} />
               Adicionar Apólice
             </button>
@@ -102,8 +97,7 @@ const Produtos: React.FC = () => {
             {seguros.map((seguro) => (
               <div 
                 key={seguro.id} 
-                className="bg-foxCard border border-white/5 rounded-3xl overflow-hidden backdrop-blur-sm 
-                hover:border-foxCyan/30 transition-all group shadow-2xl"
+                className="bg-foxCard border border-white/5 rounded-3xl overflow-hidden backdrop-blur-sm hover:border-foxCyan/30 transition-all group shadow-2xl"
               >
                 
                 <div className="h-48 bg-black/40 flex items-center justify-center relative overflow-hidden group p-4">
